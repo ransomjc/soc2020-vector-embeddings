@@ -1,0 +1,552 @@
+﻿soc_code,mean,stdev,description,group,group_count
+1,1.84,0.0,"Managers, directors and senior officials",Major,2
+11,1.84,0.17,Corporate managers and directors,Sub-Major,7
+111,1.52,0.37,Chief executives and senior officials,Minor,2
+1111,1.78,0.44,Chief executives and senior officials,Unit,9
+1112,1.25,0.71,Elected officers and representatives,Unit,8
+112,1.86,0.13,Production managers and directors,Minor,3
+1121,1.75,0.5,Production managers and directors in manufacturing,Unit,4
+1122,2.0,0.0,Production managers and directors in construction,Unit,4
+1123,1.83,0.41,Production managers and directors in mining and energy,Unit,6
+113,1.92,0.2,Functional managers and directors,Minor,8
+1131,2.0,0.0,Financial managers and directors,Unit,6
+1132,2.12,0.35,"Marketing, sales and advertising directors",Unit,8
+1133,2.17,0.41,Public relations and communications directors,Unit,6
+1134,1.86,0.38,Purchasing managers and directors,Unit,7
+1135,1.67,0.52,Charitable organisation managers and directors,Unit,6
+1136,2.0,0.0,Human resource managers and directors,Unit,9
+1137,1.88,0.35,Information technology directors,Unit,8
+1139,1.62,0.52,Functional managers and directors n.e.c.,Unit,8
+114,2.0,,"Directors in logistics, warehousing and transport",Minor,1
+1140,2.0,0.0,"Directors in logistics, warehousing and transport",Unit,9
+115,1.86,,Managers and directors in retail and wholesale,Minor,1
+1150,1.86,0.38,Managers and directors in retail and wholesale,Unit,7
+116,1.71,0.12,Senior officers in protective services,Minor,3
+1161,1.75,0.5,Officers in armed forces,Unit,4
+1162,1.8,0.45,Senior police officers,Unit,5
+1163,1.57,0.53,"Senior officers in fire, ambulance, prison and related services",Unit,7
+117,2.0,0.0,Health and social services managers and directors,Minor,2
+1171,2.0,0.0,Health services and public health managers and directors,Unit,9
+1172,2.0,0.0,Social services managers and directors,Unit,6
+12,1.84,0.13,Other managers and proprietors,Sub-Major,5
+121,1.78,0.04,Managers and proprietors in agriculture related services,Minor,2
+1211,1.8,0.45,Managers and proprietors in agriculture and horticulture,Unit,5
+1212,1.75,0.45,"Managers and proprietors in forestry, fishing and related services",Unit,12
+122,1.69,0.19,Managers and proprietors in hospitality and leisure services,Minor,5
+1221,1.6,0.89,Hotel and accommodation managers and proprietors,Unit,5
+1222,1.62,0.52,Restaurant and catering establishment managers and proprietors,Unit,8
+1223,1.5,0.58,Publicans and managers of licensed premises,Unit,4
+1224,1.71,0.76,Leisure and sports managers and proprietors,Unit,7
+1225,2.0,0.0,Travel agency managers and proprietors,Unit,6
+123,1.78,0.29,Managers and proprietors in health and care services,Minor,3
+1231,2.11,0.33,Health care practice managers,Unit,9
+1232,1.57,0.79,"Residential, day and domiciliary care managers and proprietors",Unit,7
+1233,1.67,0.52,Early education and childcare services proprietors,Unit,6
+124,2.0,0.0,"Managers in logistics, warehousing and transport",Minor,3
+1241,2.0,0.0,Managers in transport and distribution,Unit,6
+1242,2.0,0.0,Managers in storage and warehousing,Unit,5
+1243,2.0,0.0,Managers in logistics,Unit,5
+125,1.97,0.1,Managers and proprietors in other services,Minor,9
+1251,2.0,0.0,"Property, housing and estate managers",Unit,11
+1252,2.14,0.38,Garage managers and proprietors,Unit,7
+1253,1.88,0.64,Hairdressing and beauty salon managers and proprietors,Unit,8
+1254,2.0,0.63,Waste disposal and environmental services managers,Unit,6
+1255,1.86,0.69,Managers and directors in the creative industries,Unit,7
+1256,2.0,0.0,Betting shop and gambling establishment managers,Unit,6
+1257,2.0,0.58,Hire services managers and proprietors,Unit,7
+1258,1.83,0.41,Directors in consultancy services,Unit,6
+1259,2.0,0.0,Managers and proprietors in other services n.e.c.,Unit,6
+2,1.81,0.12,Professional occupations,Major,4
+21,1.94,0.08,"Science, research, engineering and technology professionals",Sub-Major,6
+211,1.92,0.1,Natural and social science professionals,Minor,6
+2111,2.0,0.0,Chemical scientists,Unit,5
+2112,1.8,0.45,Biological scientists,Unit,5
+2113,1.83,0.41,Biochemists and biomedical scientists,Unit,6
+2114,2.0,0.0,Physical scientists,Unit,4
+2115,1.86,0.38,Social and humanities scientists,Unit,7
+2119,2.0,0.0,Natural and social science professionals n.e.c.,Unit,10
+212,2.0,0.0,Engineering professionals,Minor,8
+2121,2.0,0.0,Civil engineers,Unit,6
+2122,2.0,0.0,Mechanical engineers,Unit,5
+2123,2.0,0.0,Electrical engineers,Unit,5
+2124,2.0,0.0,Electronics engineers,Unit,5
+2125,2.0,0.0,Production and process engineers,Unit,8
+2126,2.0,0.0,Aerospace engineers,Unit,5
+2127,2.0,0.0,Engineering project managers and project engineers,Unit,8
+2129,2.0,0.0,Engineering professionals n.e.c.,Unit,7
+213,1.99,0.07,Information technology professionals,Minor,8
+2131,2.0,0.0,IT project managers,Unit,7
+2132,1.83,0.41,IT managers,Unit,6
+2133,2.0,0.0,"IT business analysts, architects and systems designers",Unit,7
+2134,2.1,0.32,Programmers and software development professionals ,Unit,10
+2135,2.0,0.0,Cyber security professionals,Unit,6
+2136,2.0,0.0,IT quality and testing professionals,Unit,4
+2137,2.0,0.0,IT network professionals,Unit,5
+2139,2.0,0.0,Information technology professionals n.e.c.,Unit,4
+214,1.79,0.06,Web and multimedia design professionals,Minor,2
+2141,1.75,0.5,Web design professionals,Unit,4
+2142,1.83,0.41,Graphic and multimedia designers,Unit,6
+215,1.94,0.08,Conservation and environment professionals,Minor,2
+2151,2.0,0.0,Conservation professionals,Unit,9
+2152,1.89,0.33,Environment professionals,Unit,9
+216,2.0,0.0,Research and development (r&d) and other research professionals,Minor,2
+2161,2.0,0.0,Research and development (r&d) managers ,Unit,5
+2162,2.0,0.0,"Other researchers, unspecified discipline",Unit,8
+22,1.66,0.15,Health professionals,Sub-Major,5
+221,1.87,0.01,Medical practitioners,Minor,2
+2211,1.86,0.38,Generalist medical practitioners,Unit,7
+2212,1.88,0.35,Specialist medical practitioners,Unit,8
+222,1.69,0.22,Therapy professionals,Minor,7
+2221,1.57,0.53,Physiotherapists,Unit,7
+2222,1.71,0.49,Occupational therapists,Unit,7
+2223,1.67,0.52,Speech and language therapists,Unit,6
+2224,1.5,0.58,Psychotherapists and cognitive behaviour therapists,Unit,4
+2225,2.0,0.0,Clinical psychologists,Unit,6
+2226,1.94,0.18,Other psychologists,Unit,8
+2229,1.43,0.98,Therapy professionals n.e.c.,Unit,7
+223,1.62,0.18,Nursing professionals,Minor,7
+2231,1.43,0.79,Midwifery nurses,Unit,7
+2232,1.67,0.52,Registered community nurses,Unit,6
+2233,1.71,0.49,Registered specialist nurses,Unit,7
+2234,1.67,0.52,Registered nurse practitioners,Unit,6
+2235,1.67,0.52,Registered mental health nurses,Unit,6
+2236,1.86,0.38,Registered children's nurses,Unit,7
+2237,1.33,0.82,Other registered nursing professionals ,Unit,6
+224,1.44,,Veterinarians,Minor,1
+2240,1.44,0.73,Veterinarians,Unit,9
+225,1.66,0.44,Other health professionals,Minor,7
+2251,2.0,0.0,Pharmacists,Unit,8
+2252,2.0,0.0,Optometrists,Unit,5
+2253,1.8,0.42,Dental practitioners,Unit,10
+2254,2.0,0.47,Medical radiographers,Unit,10
+2255,0.8,1.1,Paramedics,Unit,5
+2256,1.44,0.53,Podiatrists,Unit,9
+2259,1.57,0.53,Other health professionals n.e.c.,Unit,7
+23,1.79,0.1,Teaching and other educational professionals,Sub-Major,2
+231,1.72,0.28,Teaching professionals,Minor,8
+2311,1.86,0.38,Higher education teaching professionals,Unit,7
+2312,2.0,0.71,Further education teaching professionals,Unit,5
+2313,1.56,0.73,Secondary education teaching professionals,Unit,9
+2314,1.44,0.53,Primary education teaching professionals,Unit,9
+2315,1.57,0.53,Nursery education teaching professionals,Unit,7
+2316,1.3,0.82,Special and additional needs education teaching professionals,Unit,10
+2317,2.0,0.0,Teachers of english as a foreign language,Unit,5
+2319,2.0,0.0,Teaching professionals n.e.c.,Unit,3
+232,1.86,0.19,Other educational professionals,Minor,5
+2321,1.71,0.49,Head teachers and principals,Unit,7
+2322,2.0,0.0,Education managers ,Unit,9
+2323,2.0,0.0,Education advisers and school inspectors,Unit,7
+2324,1.6,0.55,Early education and childcare services managers,Unit,5
+2329,2.0,0.0,Other educational professionals n.e.c,Unit,6
+24,1.86,0.18,"Business, media and public service professionals",Sub-Major,9
+241,1.55,0.33,Legal professionals,Minor,3
+2411,1.2,0.45,Barristers and judges,Unit,5
+2412,1.6,0.55,Solicitors and lawyers,Unit,5
+2419,1.86,0.38,Legal professionals n.e.c.,Unit,7
+242,2.05,0.08,Finance professionals,Minor,3
+2421,2.0,0.0,Chartered and certified accountants,Unit,9
+2422,2.14,0.38,Finance and investment analysts and advisers,Unit,7
+2423,2.0,0.0,Taxation experts,Unit,5
+243,1.92,0.09,"Business, research and administrative professionals",Minor,6
+2431,1.8,0.45,Management consultants and business analysts,Unit,5
+2432,1.83,0.41,Marketing and commercial managers,Unit,6
+2433,2.0,0.0,"Actuaries, economists and statisticians",Unit,6
+2434,2.0,0.6,Business and related research professionals,Unit,12
+2435,2.0,0.0,Professional/chartered company secretaries ,Unit,7
+2439,1.9,0.32,"Business, research and administrative professionals n.e.c.",Unit,10
+244,1.86,,Business and financial project management professionals,Minor,1
+2440,1.86,0.69,Business and financial project management professionals,Unit,7
+245,1.87,0.1,"Architects, chartered architectural technologists, planning officers, surveyors and construction professionals",Minor,5
+2451,1.8,0.45,Architects,Unit,5
+2452,1.9,0.32,"Chartered architectural technologists, planning officers and consultants",Unit,10
+2453,2.0,0.0,Quantity surveyors,Unit,6
+2454,1.75,0.5,Chartered surveyors,Unit,4
+2455,1.92,0.29,Construction project managers and related professionals,Unit,12
+246,1.58,0.34,Welfare professionals,Minor,5
+2461,1.88,0.35,Social workers,Unit,8
+2462,1.6,0.55,Probation officers,Unit,5
+2463,1.0,0.63,Clergy,Unit,6
+2464,1.67,0.52,Youth work professionals,Unit,6
+2469,1.75,0.46,Welfare professionals n.e.c.,Unit,8
+247,1.96,0.23,Librarians and related professionals,Minor,2
+2471,2.12,0.64,Librarians,Unit,8
+2472,1.8,0.42,"Archivists, conservators and curators",Unit,10
+248,2.0,0.0,Quality and regulatory professionals,Minor,3
+2481,2.0,0.0,Quality control and planning engineers,Unit,6
+2482,2.0,0.0,Quality assurance and regulatory professionals,Unit,5
+2483,2.0,0.0,Environmental health professionals,Unit,7
+249,1.94,0.2,Media professionals,Minor,4
+2491,2.0,0.0,"Newspaper, periodical and broadcast editors",Unit,4
+2492,1.83,0.41,Newspaper and periodical broadcast journalists and reporters,Unit,6
+2493,1.75,0.5,Public relations professionals,Unit,4
+2494,2.2,0.45,Advertising accounts managers and creative directors,Unit,5
+3,1.55,0.42,Associate professional occupations,Major,5
+31,2.04,0.14,"Science, engineering and technology associate professionals",Sub-Major,3
+311,1.88,0.19,"Science, engineering and production technicians",Minor,7
+3111,2.14,0.38,Laboratory technicians,Unit,7
+3112,1.83,0.41,Electrical and electronics technicians ,Unit,6
+3113,1.89,0.33,Engineering technicians ,Unit,9
+3114,1.71,0.49,Building and civil engineering technicians ,Unit,7
+3115,2.0,0.0,Quality assurance technicians ,Unit,7
+3116,2.0,0.0,"Planning, process and production technicians",Unit,12
+3119,1.6,0.55,"Science, engineering and production technicians n.e.c.",Unit,5
+312,2.12,,"Cad, drawing and architectural technicians",Minor,1
+3120,2.12,0.35,"CAD, drawing and architectural technicians",Unit,8
+313,2.13,0.13,Information technology technicians,Minor,3
+3131,2.14,0.38,IT operations technicians,Unit,7
+3132,2.25,0.71,IT user support technicians,Unit,8
+3133,2.0,0.0,Database administrators and web content technicians,Unit,7
+32,1.39,0.29,Health and social care associate professionals,Sub-Major,4
+321,1.58,0.46,Health associate professionals,Minor,5
+3211,1.4,0.55,Dispensing opticians,Unit,5
+3212,2.0,0.0,Pharmaceutical technicians,Unit,7
+3213,1.83,0.41,Medical and dental technicians,Unit,6
+3214,0.86,0.9,Complementary health associate professionals,Unit,7
+3219,1.8,0.45,Health associate professionals n.e.c.,Unit,5
+322,1.65,0.28,Welfare and housing associate professionals,Minor,5
+3221,1.2,0.45,Youth and community workers,Unit,5
+3222,1.67,0.82,Child and early years officers,Unit,6
+3223,1.88,0.35,Housing officers,Unit,8
+3224,1.6,0.55,Counsellors,Unit,5
+3229,1.88,0.35,Welfare and housing associate professionals n.e.c.,Unit,8
+323,1.33,0.16,Teaching and childcare associate professionals,Minor,2
+3231,1.22,0.83,Higher level teaching assistants,Unit,9
+3232,1.44,0.88,Early education and childcare practitioners,Unit,9
+324,1.0,,Veterinary nurses,Minor,1
+3240,1.0,0.53,Veterinary nurses,Unit,8
+33,0.99,,Protective service occupations,Sub-Major,1
+331,0.99,0.5,Protective service occupations,Minor,5
+3311,0.78,0.44,Non-commissioned officers and other ranks,Unit,9
+3312,1.12,0.83,Police officers (sergeant and below),Unit,8
+3313,0.56,0.88,Fire service officers (watch manager and below),Unit,9
+3314,0.67,0.71,Prison service officers (below principal officer),Unit,9
+3319,1.8,0.42,Protective service associate professionals n.e.c.,Unit,10
+34,1.44,0.38,"Culture, media and sports occupations",Sub-Major,3
+341,1.34,0.51,"Artistic, literary and media occupations",Minor,7
+3411,1.33,0.5,Artists,Unit,9
+3412,2.0,0.0,"Authors, writers and translators",Unit,7
+3413,1.0,0.58,"Actors, entertainers and presenters",Unit,7
+3414,0.5,1.0,Dancers and choreographers,Unit,4
+3415,1.2,0.84,Musicians,Unit,5
+3416,1.86,0.38,"Arts officers, producers and directors",Unit,7
+3417,1.5,0.52,"Photographers, audio-visual and broadcasting equipment operators",Unit,12
+342,1.86,0.15,Design occupations ,Minor,3
+3421,1.86,0.38,Interior designers,Unit,7
+3422,2.0,0.0,"Clothing, fashion and accessories designers",Unit,7
+3429,1.71,0.49,Design occupations n.e.c.,Unit,7
+343,1.12,0.8,Sports and fitness occupations,Minor,3
+3431,0.2,0.45,Sports players,Unit,5
+3432,1.5,0.76,"Sports coaches, instructors and officials",Unit,8
+3433,1.67,0.52,Fitness and wellbeing instructors,Unit,6
+35,1.89,0.16,Business and public service associate professionals,Sub-Major,8
+351,1.52,0.12,Transport associate professionals,Minor,2
+3511,1.6,0.7,Aircraft pilots and air traffic controllers,Unit,10
+3512,1.43,0.53,Ship and hovercraft officers,Unit,7
+352,1.83,,Legal associate professionals,Minor,1
+3520,1.83,0.41,Legal associate professionals,Unit,6
+353,2.03,0.06,Finance associate professionals,Minor,4
+3531,2.12,0.35,Brokers,Unit,8
+3532,2.0,0.0,Insurance underwriters,Unit,6
+3533,2.0,0.0,Financial and accounting technicians,Unit,5
+3534,2.0,0.0,Financial accounts managers,Unit,6
+354,2.0,0.0,Business associate professionals,Minor,5
+3541,2.0,0.0,"Estimators, valuers and assessors",Unit,5
+3542,2.0,0.0,Importers and exporters,Unit,5
+3543,2.0,0.0,Project support officers,Unit,5
+3544,2.0,0.0,Data analysts,Unit,4
+3549,2.0,0.0,Business associate professionals n.e.c.,Unit,4
+355,2.0,0.31,"Sales, marketing and related associate professionals",Minor,7
+3551,2.0,0.47,Buyers and procurement officers,Unit,10
+3552,1.8,0.45,Business sales executives,Unit,5
+3553,2.5,0.55,Merchandisers ,Unit,6
+3554,2.2,0.45,Advertising and marketing associate professionals,Unit,5
+3555,1.67,0.52,Estate agents and auctioneers,Unit,6
+3556,2.14,0.38,Sales accounts and business development managers,Unit,7
+3557,1.67,0.52,Events managers and organisers,Unit,6
+356,1.89,,Public services associate professionals,Minor,1
+3560,1.89,0.33,Public services associate professionals,Unit,9
+357,1.92,0.1,"HR, training and other vocational associate guidance professionals",Minor,4
+3571,2.0,0.0,Human resources and industrial relations officers,Unit,6
+3572,1.83,0.41,Careers advisers and vocational guidance specialists,Unit,6
+3573,1.83,0.41,Information technology trainers,Unit,6
+3574,2.0,0.0,Other vocational and industrial trainers,Unit,6
+358,1.93,0.1,Regulatory associate professionals,Minor,2
+3581,2.0,0.0,Inspectors of standards and regulations,Unit,13
+3582,1.86,0.38,Health and safety managers and officers,Unit,7
+4,2.37,0.08,Administrative and secretarial occupations,Major,2
+41,2.31,0.39,Administrative occupations,Sub-Major,5
+411,2.44,0.1,Administrative occupations: government and related organisations,Minor,3
+4111,2.5,0.55,National government administrative occupations,Unit,6
+4112,2.33,0.82,Local government administrative occupations,Unit,6
+4113,2.5,0.55,Officers of non-governmental organisations,Unit,6
+412,2.06,0.13,Administrative occupations: finance,Minor,5
+4121,2.0,0.0,Credit controllers,Unit,5
+4122,2.29,0.49,"Book-keepers, payroll managers and wages clerks",Unit,7
+4123,2.0,0.0,Bank and post office clerks,Unit,6
+4124,2.0,0.0,Finance officers,Unit,4
+4129,2.0,1.22,Financial administrative occupations n.e.c.,Unit,5
+413,2.51,0.27,Administrative occupations: records,Minor,6
+4131,2.75,0.5,Records clerks and assistants,Unit,4
+4132,2.43,0.53,Pensions and insurance clerks and assistants,Unit,7
+4133,2.67,0.52,Stock control clerks and assistants,Unit,6
+4134,2.8,0.45,Transport and distribution clerks and assistants,Unit,5
+4135,2.2,0.84,Library clerks and assistants,Unit,5
+4136,2.2,0.45,Human resources administrative occupations,Unit,5
+414,1.78,0.2,Administrative occupations: office managers and supervisors,Minor,3
+4141,2.0,0.0,Office managers,Unit,4
+4142,1.6,0.55,Office supervisors,Unit,5
+4143,1.75,0.5,Customer service managers,Unit,4
+415,2.75,0.25,Other administrative occupations,Minor,3
+4151,2.5,0.55,Sales administrators,Unit,6
+4152,3.0,0.0,Data entry administrators,Unit,6
+4159,2.75,0.5,Other administrative occupations n.e.c.,Unit,4
+42,2.42,,Secretarial and related occupations,Sub-Major,1
+421,2.42,0.26,Secretarial and related occupations,Minor,7
+4211,2.33,0.52,Medical secretaries,Unit,6
+4212,2.67,0.52,Legal secretaries,Unit,6
+4213,2.29,0.76,School secretaries,Unit,7
+4214,2.56,1.01,Company secretaries and administrators,Unit,9
+4215,2.33,0.52,Personal assistants and other secretaries,Unit,6
+4216,2.0,1.1,Receptionists,Unit,6
+4217,2.75,0.5,Typists and related keyboard occupations,Unit,4
+5,0.87,0.15,Skilled trades occupations,Major,4
+51,0.81,,Skilled agricultural and related trades,Sub-Major,1
+511,0.81,0.41,Agricultural and related trades,Minor,5
+5111,1.43,0.98,Farmers,Unit,7
+5112,0.33,0.52,Horticultural trades,Unit,6
+5113,0.86,0.9,Gardeners and landscape gardeners,Unit,7
+5114,0.6,0.55,Groundsmen and greenkeepers,Unit,5
+5119,0.83,0.75,Agricultural and fishing trades n.e.c.,Unit,6
+52,1.08,0.48,"Skilled metal, electrical and electronic trades",Sub-Major,5
+521,0.53,0.23,"Metal forming, welding and related trades",Minor,4
+5211,0.57,0.79,Sheet metal workers,Unit,7
+5212,0.25,0.62,"Metal plate workers, smiths, moulders and related occupations",Unit,12
+5213,0.5,0.84,Welding trades,Unit,6
+5214,0.8,0.45,Pipe fitters,Unit,5
+522,1.13,0.18,"Metal machining, fitting and instrument making trades",Minor,5
+5221,1.33,0.52,Metal machining setters and setter-operators,Unit,6
+5222,1.0,0.71,"Tool makers, tool fitters and markers-out",Unit,5
+5223,1.0,0.71,Metal working production and maintenance fitters,Unit,5
+5224,1.0,0.76,Precision instrument makers and repairers,Unit,8
+5225,1.33,0.52,Air-conditioning and refrigeration installers and repairers,Unit,6
+523,0.79,0.62,Vehicle trades,Minor,6
+5231,1.12,0.35,"Vehicle technicians, mechanics and electricians",Unit,8
+5232,0.17,0.41,Vehicle body builders and repairers ,Unit,6
+5233,0.17,0.41,Vehicle paint technicians,Unit,6
+5234,1.67,0.82,Aircraft maintenance and related trades,Unit,6
+5235,0.43,0.79,Boat and ship builders and repairers,Unit,7
+5236,1.17,0.98,Rail and rolling stock builders and repairers,Unit,6
+524,1.13,0.48,Electrical and electronic trades,Minor,7
+5241,0.5,0.84,Electricians and electrical fitters,Unit,6
+5242,0.78,0.44,Telecoms and related network installers and repairers,Unit,9
+5243,0.83,0.41,"Tv, video and audio servicers and repairers",Unit,6
+5244,1.8,0.84,Computer system and equipment installers and servicers,Unit,5
+5245,1.4,0.55,Security system installers and repairers,Unit,5
+5246,1.6,0.55,Electrical service and maintenance mechanics and repairers,Unit,5
+5249,1.0,0.82,Electrical and electronic trades n.e.c.,Unit,7
+525,1.8,,"Skilled metal, electrical and electronic trades supervisors",Minor,1
+5250,1.8,0.84,"Skilled metal, electrical and electronic trades supervisors",Unit,5
+53,0.74,0.75,Skilled construction and building trades,Sub-Major,3
+531,0.42,0.24,Construction and building trades,Minor,8
+5311,0.6,0.89,Steel erectors,Unit,5
+5312,0.25,0.5,Stonemasons and related trades,Unit,4
+5313,0.4,0.89,Bricklayers ,Unit,5
+5314,0.4,0.89,"Roofers, roof tilers and slaters",Unit,5
+5315,0.5,0.84,Plumbers and heating and ventilating installers and repairers,Unit,6
+5316,0.4,0.89,Carpenters and joiners,Unit,5
+5317,0.83,0.98,"Glaziers, window fabricators and fitters",Unit,6
+5319,0.0,0.0,Construction and building trades n.e.c.,Unit,7
+532,0.2,0.35,Building finishing trades,Minor,3
+5321,0.0,0.0,Plasterers,Unit,7
+5322,0.6,0.89,Floorers and wall tilers,Unit,5
+5323,0.0,0.0,Painters and decorators,Unit,5
+533,1.6,,Construction and building trades supervisors,Minor,1
+5330,1.6,0.55,Construction and building trades supervisors,Unit,5
+54,0.86,0.41,"Textiles, printing and other skilled trades",Sub-Major,4
+541,0.47,0.38,Textiles and garments trades,Minor,4
+5411,0.12,0.35,Upholsterers,Unit,8
+5412,0.17,0.41,Footwear and leather working trades,Unit,6
+5413,0.88,0.83,Tailors and dressmakers,Unit,8
+5419,0.71,0.76,"Textiles, garments and related trades n.e.c.",Unit,7
+542,1.42,0.98,Printing trades,Minor,3
+5421,2.5,0.55,Pre-press technicians,Unit,6
+5422,1.2,1.03,Printers,Unit,10
+5423,0.57,0.53,Print finishing and binding workers,Unit,7
+543,0.85,0.71,Food preparation and hospitality trades,Minor,6
+5431,0.0,0.0,Butchers,Unit,5
+5432,0.33,0.52,Bakers and flour confectioners,Unit,6
+5433,0.57,0.79,Fishmongers and poultry dressers,Unit,7
+5434,1.2,0.45,Chefs,Unit,5
+5435,1.0,0.82,Cooks,Unit,4
+5436,2.0,0.0,Catering and bar managers,Unit,5
+544,0.69,0.32,Other skilled trades,Minor,4
+5441,0.5,0.55,"Glass and ceramics makers, decorators and finishers",Unit,6
+5442,0.5,0.84,Furniture makers and other craft woodworkers,Unit,6
+5443,1.17,0.41,Florists,Unit,6
+5449,0.6,0.7,Other skilled trades n.e.c.,Unit,10
+6,1.06,0.27,"Caring, leisure and other service occupations",Major,3
+61,0.76,0.18,Caring personal service occupations,Sub-Major,3
+611,0.58,0.27,Teaching and childcare support occupations,Minor,6
+6111,0.5,0.55,Early education and childcare assistants,Unit,6
+6112,0.67,0.82,Teaching assistants,Unit,6
+6113,1.0,1.0,Educational support assistants,Unit,7
+6114,0.71,0.95,Childminders,Unit,7
+6116,0.29,0.76,Nannies and au pairs,Unit,7
+6117,0.29,0.49,Playworkers,Unit,7
+612,0.93,0.51,Animal care and control services,Minor,2
+6121,1.29,0.49,Pest control officers,Unit,7
+6129,0.57,0.79,Animal care services occupations n.e.c,Unit,7
+613,0.77,0.2,Caring personal services,Minor,8
+6131,0.4,0.55,Nursing auxiliaries and assistants,Unit,5
+6132,0.83,0.75,Ambulance staff (excluding paramedics),Unit,6
+6133,0.67,0.82,Dental nurses,Unit,6
+6134,0.89,0.6,Houseparents and residential wardens,Unit,9
+6135,0.75,0.46,Care workers and home carers,Unit,8
+6136,1.09,0.83,Senior care workers,Unit,11
+6137,0.67,0.82,Care escorts,Unit,6
+6138,0.83,0.75,"Undertakers, mortuary and crematorium assistants",Unit,6
+62,1.29,0.41,"Leisure, travel and related personal service occupations",Sub-Major,5
+621,1.11,0.81,Leisure and travel services,Minor,5
+6211,0.78,0.67,Sports and leisure assistants,Unit,9
+6212,2.5,0.55,Travel agents,Unit,6
+6213,0.57,0.79,Air travel assistants,Unit,7
+6214,0.57,0.79,Rail travel assistants,Unit,7
+6219,1.11,0.93,Leisure and travel service occupations n.e.c.,Unit,9
+622,0.94,0.08,Hairdressers and related services,Minor,2
+6221,0.89,1.05,Hairdressers and barbers,Unit,9
+6222,1.0,0.87,Beauticians and related occupations,Unit,9
+623,1.23,0.04,Housekeeping and related services,Minor,2
+6231,1.25,1.5,Housekeepers and related occupations,Unit,4
+6232,1.2,0.84,Caretakers,Unit,5
+624,2.0,,Cleaning and housekeeping managers and supervisors,Minor,1
+6240,2.0,0.0,Cleaning and housekeeping managers and supervisors,Unit,6
+625,1.17,,Bed and breakfast and guest house owners and proprietors ,Minor,1
+6250,1.17,0.98,Bed and breakfast and guest house owners and proprietors ,Unit,6
+63,1.13,,Community and civil enforcement occupations,Sub-Major,1
+631,1.13,0.42,Community and civil enforcement occupations,Minor,2
+6311,0.83,0.41,Police community support officers,Unit,6
+6312,1.43,0.98,Parking and civil enforcement occupations,Unit,7
+7,1.94,0.32,Sales and customer service occupations,Major,2
+71,1.71,0.53,Sales occupations,Sub-Major,3
+711,2.03,0.38,Sales assistants and retail cashiers,Minor,5
+7111,1.5,0.55,Sales and retail assistants,Unit,6
+7112,2.2,1.3,Retail cashiers and check-out operators,Unit,5
+7113,2.5,0.55,Telephone salespersons,Unit,6
+7114,1.83,0.41,Pharmacy and optical dispensing assistants,Unit,6
+7115,2.12,0.83,Vehicle and parts salespersons and advisers,Unit,8
+712,1.1,0.71,Sales related occupations,Minor,6
+7121,1.8,0.84,Collector salespersons and credit agents,Unit,5
+7122,1.0,1.0,"Debt, rent and other cash collectors",Unit,7
+7123,0.33,0.52,Roundspersons and van salespersons,Unit,6
+7124,0.2,0.45,Market and street traders and assistants,Unit,5
+7125,1.75,0.5,Visual merchandisers and related occupations,Unit,4
+7129,1.5,0.55,Sales related occupations n.e.c.,Unit,6
+713,2.0,0.0,Shopkeepers and sales supervisors,Minor,2
+7131,2.0,0.0,Shopkeepers and owners - retail and wholesale,Unit,8
+7132,2.0,0.71,Sales supervisors - retail and wholesale ,Unit,5
+72,2.16,0.23,Customer service occupations,Sub-Major,2
+721,2.33,0.35,Customer service occupations,Minor,5
+7211,2.33,0.52,Call and contact centre occupations,Unit,6
+7212,2.83,0.41,Telephonists,Unit,6
+7213,2.5,0.55,Communication operators,Unit,6
+7214,2.0,1.15,Market research interviewers,Unit,4
+7219,2.0,0.0,Customer service occupations n.e.c.,Unit,6
+722,2.0,,Customer service supervisors,Minor,1
+7220,2.0,0.0,Customer service supervisors,Unit,5
+8,0.84,0.12,"Process, plant and machine operatives",Major,2
+81,0.92,0.57,"Process, plant and machine operatives",Sub-Major,6
+811,1.0,0.19,Process operatives,Minor,6
+8111,1.17,0.41,"Food, drink and tobacco process operatives",Unit,6
+8112,1.14,0.9,Textile process operatives,Unit,7
+8113,1.14,0.69,Chemical and related process operatives,Unit,7
+8114,1.0,0.89,Plastics process operatives,Unit,6
+8115,0.71,0.49,Metal making and treating process operatives,Unit,7
+8119,0.83,0.98,Process operatives n.e.c.,Unit,6
+812,0.33,,Metal working machine operatives,Minor,1
+8120,0.33,0.52,Metal working machine operatives ,Unit,6
+813,0.75,0.57,Plant and machine operatives,Minor,6
+8131,0.5,0.58,Paper and wood machine operatives,Unit,4
+8132,0.29,0.49,Mining and quarry workers and related operatives,Unit,7
+8133,1.83,0.41,Energy plant operatives,Unit,6
+8134,0.71,0.76,Water and sewerage plant operatives,Unit,7
+8135,0.86,0.38,Printing machine assistants,Unit,7
+8139,0.33,0.82,Plant and machine operatives n.e.c.,Unit,6
+814,1.27,0.68,Assemblers and routine operatives,Minor,7
+8141,1.0,0.71,Assemblers (electrical and electronic products),Unit,5
+8142,1.5,0.58,Assemblers (vehicles and metal goods),Unit,4
+8143,2.0,0.71,Routine inspectors and testers,Unit,5
+8144,2.17,0.98,"Weighers, graders and sorters",Unit,6
+8145,0.2,0.45,"Tyre, exhaust and windscreen fitters",Unit,5
+8146,1.0,1.0,Sewing machinists,Unit,5
+8149,1.0,0.63,Assemblers and routine operatives n.e.c.,Unit,6
+815,0.34,0.14,Construction operatives,Minor,4
+8151,0.4,0.89,"Scaffolders, stagers and riggers",Unit,5
+8152,0.29,0.49,Road construction operatives,Unit,7
+8153,0.5,0.84,Rail construction and maintenance operatives,Unit,6
+8159,0.17,0.41,Construction operatives n.e.c.,Unit,6
+816,1.8,,"Production, factory and assembly supervisors ",Minor,1
+8160,1.8,0.45,"Production, factory and assembly supervisors",Unit,5
+82,0.75,0.26,Transport and mobile machine drivers and operatives,Sub-Major,3
+821,1.01,0.53,Road transport drivers,Minor,6
+8211,1.14,1.07,Heavy and large goods vehicle drivers,Unit,7
+8212,1.0,1.0,Bus and coach drivers,Unit,7
+8213,0.0,0.0,Taxi and cab drivers and chauffeurs,Unit,5
+8214,1.0,1.1,Delivery drivers and couriers,Unit,6
+8215,1.4,0.55,Driving instructors,Unit,5
+8219,1.5,1.29,Road transport drivers n.e.c.,Unit,4
+822,0.49,0.29,Mobile machine drivers and operatives,Minor,3
+8221,0.17,0.41,Crane drivers,Unit,6
+8222,0.6,1.34,Fork-lift truck drivers,Unit,5
+8229,0.71,0.76,Mobile machine drivers and operatives n.e.c.,Unit,7
+823,0.75,0.35,Other drivers and transport operatives,Minor,5
+8231,0.56,0.53,Train and tram drivers,Unit,9
+8232,0.6,0.55,Marine and waterways transport operatives,Unit,5
+8233,0.43,0.79,Air transport operatives,Unit,7
+8234,0.83,0.98,Rail transport operatives,Unit,6
+8239,1.33,0.82,Other drivers and transport operatives n.e.c.,Unit,6
+9,0.58,0.35,Elementary occupations,Major,2
+91,0.33,0.15,Elementary trades and related occupations,Sub-Major,3
+911,0.37,0.07,Elementary agricultural occupations,Minor,3
+9111,0.29,0.49,Farm workers,Unit,7
+9112,0.4,0.7,Forestry and related workers,Unit,10
+9119,0.43,0.53,Fishing and other elementary agriculture occupations n.e.c.,Unit,7
+912,0.17,0.11,Elementary construction occupations,Minor,2
+9121,0.25,0.5,Groundworkers,Unit,4
+9129,0.09,0.3,Elementary construction occupations n.e.c.,Unit,11
+913,0.46,0.6,Elementary process plant occupations,Minor,3
+9131,0.0,0.0,Industrial cleaning process occupations,Unit,3
+9132,1.14,1.07,"Packers, bottlers, canners and fillers",Unit,7
+9139,0.25,0.46,Elementary process plant occupations n.e.c.,Unit,8
+92,0.83,0.5,Elementary administration and service occupations,Sub-Major,6
+921,1.75,1.41,Elementary administration occupations,Minor,2
+9211,0.75,0.5,"Postal workers, mail sorters and messengers",Unit,4
+9219,2.75,0.5,Elementary administration occupations n.e.c.,Unit,4
+922,0.35,0.41,Elementary cleaning occupations,Minor,7
+9221,0.0,0.0,Window cleaners,Unit,3
+9222,0.0,0.0,Street cleaners,Unit,3
+9223,0.2,0.45,Cleaners and domestics,Unit,5
+9224,0.86,0.9,"Launderers, dry cleaners and pressers",Unit,7
+9225,0.17,0.41,Refuse and salvage occupations,Unit,6
+9226,0.25,0.5,Vehicle valeters and cleaners,Unit,4
+9229,1.0,1.41,Elementary cleaning occupations n.e.c.,Unit,5
+923,0.47,0.45,Elementary security occupations,Minor,3
+9231,0.9,0.74,Security guards and related occupations,Unit,10
+9232,0.0,0.0,School midday and crossing patrol occupations,Unit,7
+9233,0.5,0.58,Exam invigilators,Unit,4
+924,0.72,0.74,Elementary sales occupations,Minor,2
+9241,1.25,1.26,Shelf fillers,Unit,4
+9249,0.2,0.45,Elementary sales occupations n.e.c.,Unit,5
+925,0.92,0.74,Elementary storage occupations,Minor,4
+9251,2.0,0.71,Elementary storage supervisors,Unit,5
+9252,0.6,0.89,Warehouse operatives,Unit,5
+9253,0.75,0.96,Delivery operatives,Unit,4
+9259,0.33,0.82,Elementary storage occupations n.e.c.,Unit,6
+926,0.77,0.49,Other elementary services occupations,Minor,8
+9261,1.6,0.55,Bar and catering supervisors,Unit,5
+9262,0.0,0.0,Hospital porters,Unit,5
+9263,0.4,0.55,Kitchen and catering assistants,Unit,5
+9264,0.4,0.55,Waiters and waitresses,Unit,5
+9265,0.75,0.96,Bar staff,Unit,4
+9266,1.0,0.82,Coffee shop workers,Unit,4
+9267,1.0,0.71,Leisure and theme park attendants,Unit,5
+9269,1.0,1.07,Other elementary services occupations n.e.c.,Unit,8

@@ -1,0 +1,10 @@
+# Environment
+.env
+venv/
+__pycache__/
+
+# Large data files (optional - remove lines if you want to track these)
+*.npy
+
+# OS files
+.DS_Store

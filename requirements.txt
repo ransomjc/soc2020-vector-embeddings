@@ -1,0 +1,7 @@
+pandas
+openai
+umap-learn
+plotly
+pyyaml
+numpy
+python-dotenv

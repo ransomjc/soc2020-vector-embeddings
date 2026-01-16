@@ -1,0 +1,13 @@
+openrouter:
+  base_url: "https://openrouter.ai/api/v1"
+  model: "openai/text-embedding-3-small"
+
+umap:
+  n_neighbors: 15
+  min_dist: 0.1
+  metric: "cosine"
+
+output:
+  html_file: "soc2020_embedding_visualization.html"
+  embeddings_cache: "embeddings_cache.npy"
+  metadata_csv: "soc2020_metadata.csv"
